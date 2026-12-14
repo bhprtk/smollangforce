@@ -1,0 +1,5 @@
+lerobot[smolvla,dataset]==0.7.0
+numpy
+pandas
+huggingface_hub
+safetensors
